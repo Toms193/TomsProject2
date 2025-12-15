@@ -1,0 +1,1141 @@
+/* ----- Geral -----*/
+* {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  padding: 0;
+}
+
+/* ----- Section Geral ----- */
+
+section.sc {
+  height: 100vh;
+  background-attachment: fixed; /* faz a imagem ficar fixa enquanto rola */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-shadow: 0 0 10px black;
+  text-decoration-color: white;
+}
+
+.quadrado {
+  position: absolute;
+  top: 0vh;
+  right: 5vw;
+  width: 50vh;
+  height: 15vh;
+  background-color: hsl(0,0%,6%);
+}
+
+/* ----- Section 0 ----- */
+
+.alf_sc0 {
+  text-align: center;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 60px;
+  color: white;
+}
+
+.tbl0:hover {
+  transform: translateY(-2px); 
+}
+
+.tbl0 {
+  scroll-behavior: smooth;
+  position: absolute;
+  width: 90%;
+  left: 5%;
+  cursor: default;
+  margin-top: -73vh;
+  border-bottom-color: white;
+  border-bottom-style: solid;
+  border-bottom-width: 1px;
+  transition: transform 0.5s ease;
+}
+
+p.sc0 {
+  text-transform: capitalize;
+  line-height: 2;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 12px;
+  color: rgb(255, 255, 255);
+}
+
+.sc0 {
+  height: 100vh;
+  background-attachment: fixed; /* faz a imagem ficar fixa enquanto rola */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+audio {
+  display: none;
+}
+
+/* ----- Section 1 ----- */
+
+.Medusa-da-lua {
+  color: white;
+  font-size: 60px;
+  opacity: 0;
+  text-decoration: none;
+  transition: 1s ease;
+}
+
+.Medusa-da-lua:hover {
+  transform:translateY(-4px)
+}
+
+.sc1 { 
+  background-image: url(img/medusa_lua3.jpg);  
+}
+
+.sc1:hover {
+  .Medusa-da-lua {
+    opacity: 1;
+  }
+}
+
+/* ----- Section 2 ----- */
+
+.Agua-viva-cabeluda {
+  font-size: 60px;
+  opacity: 0;
+  text-decoration: none;
+  transition: 1s ease;
+  color: #fff;
+}
+
+.sc2 {
+  background-image: url(img/agua_viva_cabeluda2.jpg);
+}
+
+.sc2:hover {
+  .Agua-viva-cabeluda {
+    opacity: 1;
+  }
+}
+
+.Agua-viva-cabeluda:hover {
+  transform:translateY(-4px)
+}
+
+/* ----- Section 3 ----- */
+
+.Caravela-portuguesa {
+  color: white;
+  font-size: 60px;
+  opacity: 0;
+  text-decoration: none;
+  transition: 1s ease;
+}
+
+.sc3 {
+   background-image: url(img/caravela_port1.jpg); 
+  }
+
+.sc3:hover {
+  .Caravela-portuguesa {
+    opacity: 1;
+  }
+}
+
+.Caravela-portuguesa:hover {
+  transform:translateY(-4px)
+}
+
+/* ----- Section 4 ----- */
+
+.ovo-estrelado {
+  color: white;
+  font-size: 60px;
+  opacity: 0;
+  text-decoration: none;
+  transition: 1s ease;
+}
+
+.sc4 {
+   background-image: url(img/ovo_estrelado0.jpg); 
+}
+
+.sc4:hover {
+  .ovo-estrelado {
+    opacity: 1;
+  }
+} 
+
+.ovo-estrelado:hover {
+  transform:translateY(-4px)
+}
+
+/* ----- Section 5 ----- */
+
+#sc5 {
+  text-shadow: 0 0 0px;
+  opacity: 0;
+  transition-duration: 3s;
+  background-color: rgb(184, 178, 178);
+  height: 100vh;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  animation-name: anim;
+  animation-duration: 3s;
+  animation-delay: 3s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+.quiz {
+  text-transform: capitalize;
+  line-height: 2;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 15px;
+  display: inline-block;
+  color:black;
+  transition: 2s ease;
+}
+
+.quiz:hover {
+  color: rgb(4, 27, 90)
+}
+
+#sc5 .text{
+  color:black;
+  text-shadow: 0 0 2px rgb(134, 129, 129);
+}
+
+#sc5:hover {
+  opacity: 0.9;
+}
+
+#sc5:not(:hover) {
+  transition-delay: 3s
+}
+
+@keyframes anim {
+  from {background-color: rgb(179, 179, 179);}
+  to {background-color: rgb(226, 225, 223);}
+} /* Animação Background Section 5 */
+
+/* - Tabela 1 - */
+
+.tbl1 {
+  position: absolute;
+  width: 90%;
+  left: 5%;
+  margin-top: 5vh;
+  margin-bottom: 2vh;
+  cursor: default;
+}
+
+.table1 {
+  text-align: center;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 60px;
+  border-bottom: 1px;
+  border-bottom-color: black;
+  border-bottom-style: solid;
+  transition-duration: 0.3s;
+  transition-property: transform;
+}
+
+.back_top {
+  text-align: center;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 60px;
+  text-decoration: none;
+  color: black;
+}
+
+/* - Tabela 3 - */
+
+.tbl3 {
+  position: absolute;
+  width: 90%;
+  left: 5%;
+  margin-top: 38%;
+  border-top: 1px;
+  border-top-color: black;
+  border-top-style: solid;
+}
+
+.table3_1, .table3_2 {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 20px;
+  opacity: 1;
+}
+
+.table3_2 {
+  text-align: right;
+  word-spacing: small;
+  cursor: default;
+}
+
+span.api {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 40px;
+  font-weight: normal;
+  letter-spacing: 3px;
+  display: inline-block;
+  transition: transform 0.9s ease;
+}
+
+/* - Info - */
+
+.info {
+  text-transform: capitalize;
+  line-height: 2;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 17px;
+  position: absolute;
+  left: 5%;
+  margin-top: 12%;
+  cursor: default;
+}
+
+span.fp, span.tl {
+  text-transform: capitalize;
+  line-height: 2;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 17px;
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+
+a.insp {
+  text-transform: capitalize;
+  line-height: 2;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 12px;
+  color: black;
+}
+
+span.fp:hover {
+  transform: translateY(-1px);
+}
+
+span.tl:hover {
+  transform: translateY(-1px);
+}
+
+span.api:hover {
+  transform: rotate(-180deg);
+}
+
+.table1:hover {
+  transform: scale(1.03);
+}
+
+/* ----- Alforrecas Especificas----- */
+
+/* --- Imagem de fundo --- */
+
+body.MDL_body {
+  background-color: rgb(11, 28, 52);
+}
+
+/* --- Headings --- */
+
+h1 {
+  color: rgb(255, 246, 246);
+  font-size: 36px;
+  font-weight: 600;
+}
+
+h2 {
+  color: rgb(255, 246, 246);
+  font-size: 20px;
+  font-weight: 600;
+}
+
+h3{
+  color: rgb(255, 246, 246);
+  font-size: 20px;
+  font-weight:600;
+  text-align: center;
+}
+
+h6 {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+
+/* --- Header --- */
+
+.header {
+  background-image: linear-gradient(rgba(4, 18, 42, 0.345), rgb(11, 28, 52)), url(img/header1.jpg);
+  background-position: center;
+  background-size: cover;
+  min-height: 100vh;
+  position: relative;
+  width: 100%;
+}
+
+.header_quiz{
+  background-position: center;
+  position: relative;
+  width: 100%;
+}
+
+/* --- Barra de navegação --- */
+
+.title {
+  color: white;
+  font-family: Titulo;
+  text-align: center;
+  margin: 10px 40%;
+  transition: transform 0.2s ease;
+}
+
+.title:hover {
+  transform: translateY(-2px);
+}
+
+.title a {
+  color: white;
+  font-family: Titulo;
+  font-size: 4.0vw;
+  text-decoration: none;
+}
+
+.barrra-navegacao {
+  background-color: rgba(4, 18, 42, 0.345);
+  height: 60px;
+  padding: 15px 15px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  z-index: 100;
+}
+
+.LOGO {
+  position: fixed;
+  width: 100px;
+  left: 0;
+  top: 0;
+}
+
+.dropdown {
+  position: fixed;
+  display: inline-block;
+  right: 20px;
+}
+
+.dropdown-btn {
+  padding: 15px 15px;
+  cursor: pointer;
+  background-color: rgba(0,0,0,0);
+  border: none;
+  line-height: 50px;
+}
+
+.dropdown-btn:hover{
+  color: white;
+  transition: 0.5s;
+}
+
+.dropdown-content {
+  display: none; /* escondido por padrão */
+  position: absolute;
+  background-color: rgb(0,0,0,0.2);
+  min-width: 160px;
+  border: none;
+  box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+  z-index: 1;
+  text-align: left;
+  right: 0;
+  padding-top: -5px;
+}
+
+.dropdown-content a {
+  display: block;
+  padding: 8px 12px;
+  text-decoration: none;
+  color: #d9d9d9;
+}
+
+.dropdown-content a:hover {
+  background-color: rgb(11, 28, 52);
+  color: rgb(186, 184, 184);
+  transition: 0.5s;
+}
+
+#nome_barra {
+  color: rgb(255, 255, 255);
+  font-weight: 600;
+  font-size: 20px;
+  right: 180px;
+  position: fixed;
+}
+
+.perfil{
+  align-self: center;
+  position: fixed;
+  width: 60px;
+  right: 90px;;
+  top: 15px;
+  vertical-align: middle;
+  border-radius: 50%;
+  height: 60px;
+}
+
+/* --- Texto por Cima da Background_img --- */
+
+.text-box {
+  background: local;
+  color: white;
+  left: 50%;
+  position: absolute;
+  text-align: center;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+}
+
+.text-box_perfil{
+  background: local;
+  color: white;
+  left: 50%;
+  position: absolute;
+  text-align: center;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+}
+
+/* --- Footer --- */
+.footer {
+  background-color: rgba(255, 246, 246, 0.041);
+  margin-top: 50px;
+  padding: 40px 0;
+  text-align: center;
+  width: 100%;
+}
+
+
+.footer h6 {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.icons {
+  font-size: 1em;
+  word-spacing: 0.5em;
+}
+
+.icons a {
+  color: white;
+  font-size: 1.5em;
+  text-shadow: 2px 2px 2px rgba(20, 20, 20, 0.945);
+  word-spacing: 1em;
+  transition: 0.75s;
+}
+
+.icons a:hover { /* muda cor dos icons */
+  color: #4ba5efcd;
+}
+
+/* --- Características Letra --- */
+
+/* - Tipo de Letra do Título - */
+
+@font-face {
+  font-family: Titulo;
+  src: url(fonts/Chalkduster.ttf);
+}
+
+/* - Caixas de Texto - */
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 5%;
+  /* caixas de texto em linha */
+}
+
+.column {
+  margin: auto;
+  margin-top: 5%;
+}
+
+/*--- Seção informa ---*/
+
+.informa {
+  margin: auto;
+  padding-top: 50px;
+  text-align: center;
+  width: 80%;
+}
+
+.informa-col {
+  background: rgba(255, 246, 246, 0.068);
+  border-radius: 10px;
+  box-sizing: border-box;
+  flex-basis: 31.7%;
+  margin-bottom: 0%;
+  padding: 10px 10px;
+  transition: 0.5s;
+}
+
+.informa-col p {
+  color: lightgrey;
+}
+
+.info-lista {
+  color: lightgray; /* cor do texto */
+  width: 90%;    /* ocupa toda a largura do container */
+  padding-left: 20px;
+  padding-right: 20px;
+  margin: 0;
+  text-align: left;
+}
+
+.info-lista li {
+  margin-bottom: 10px; /* espaço entre os itens */
+}
+
+/* --- Primeira Tabela e Imagem --- */
+
+.caracteristicas {
+  background: rgba(255, 246, 246, 0.068);
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  flex-basis: 44%;
+  margin-bottom: 1%;
+  padding: 25px;
+  text-align: left;
+}
+
+.caracteristicas > div {
+  width: 100%; /* o container da tabela ocupa toda a largura disponível */
+}
+
+.imgxl {
+  border-radius: 5px;
+  height: 200px;
+  margin: 5px 20px 10px 0;
+  width: 310px;
+  transition: transform 1s ease;
+}
+
+.imgxl:hover {
+  transform: scale(1.05);
+}
+
+.imginforma {
+  border-radius: 5px;
+  height: 200px;
+  margin: 5px 0 15px 0;
+  width: 200px;
+  object-fit: cover;
+  transition: transform 1s ease;
+}
+
+.imginforma:hover {
+  transform: scale(1.05);
+}
+
+.tabela_caracteristicas {
+  width: 80%;
+  margin: 0 auto; /* centra a tabela horizontalmente */
+  border-collapse: collapse;
+  color: lightgray;
+}
+
+.tabela_caracteristicas th,
+.tabela_caracteristicas td {
+  border: 1px solid lightgray;
+  text-align: center;
+  padding: 8px; /* dá algum espaçamento interno */
+}
+
+/* --- Cursor  --- */
+
+/* - Transição - */
+
+.MDL_ {
+  transition: transform 0.5s ease;
+}
+
+.MDL_:hover {
+  transform: translateY(-1px);
+}
+
+/* - Tipo Cursor - */
+
+.MDL_cursor:hover {
+  cursor: default;
+}
+
+/* --- Video --- */
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh; /* ocupa a altura total da tela */
+  overflow: hidden; /* esconde partes do vídeo que saem da área */
+}
+
+.bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* o vídeo cobre toda a área sem distorcer */
+  z-index: -1; /* envia o vídeo para trás do conteúdo */
+}
+
+.timer {
+  color: #fff;
+  font-size: 15px;
+  font-weight: 350;
+}
+
+.text-box-rest{
+  width: 90%;
+  color: white;
+  position: absolute;
+  top: 23%;
+  left: 50%;
+  text-align: center;
+  transform: translate(-50%,-50%);
+  background: local;
+}
+
+.text-box-rest h1 {
+  font-size: 62px;
+  font-family: LibreFranklin;
+}
+
+.text-box-rest p {
+  margin: 5px 0 -20px;
+  font-size: 18px;
+  color: white;
+  font-family: LibreFranklin;  
+}
+
+.row-caixa-restrita {
+  height: 400px;
+  width: 700px;
+  padding: 60px;
+  background-color: rgb(20 20 20 / 80%);
+  border-radius: 30px;
+  top: 65%;
+  position: absolute;
+  justify-content: center;
+  transform: translate(-50% , -50%);
+  left: 50%;
+}
+
+.rest-col {
+  display:flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+#user_data{
+  border-radius: 30px;
+  margin: 10px 15px -20px 15px;
+  padding: 10px 10px;
+  box-sizing: border-box;
+  text-align: center;
+  font-size: 17px;
+  color:#fff;
+  font-family: LibreFranklin;
+  align-items: center;
+  position: absolute;
+  display: block;
+}
+
+.rest-col h9 {
+  font-family: LibreFranklin;
+  color: rgb(255, 255, 255);
+  text-align: left;
+  font-weight: 600;
+  font-size: 25px;
+}
+
+/*avatar escolhido pelo utilizador*/
+.rest-col img {
+  height: 130px;
+  width: 130px;
+  margin-left: 20px;
+  margin-right: 37px;
+  border-radius: 50%;
+  margin-top: 20px;
+}
+
+.row-caixa-restrita {
+  display: flex;
+  padding: 20px;
+  justify-content: flex-start;
+}
+
+/*username na página restrita*/
+#coiso {
+  margin-left: 180px;
+  color: #dddddd;
+  text-align: center;
+}
+
+/*-----botão salvar dados-----*/
+
+button3 {
+  background-color: rgb(92, 92, 227);
+  color: black;
+  border: none;
+  display: block;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font: 500 1rem LibreFranklin;
+  text-align: center;
+  padding: 0.7rem 0rem;
+  border-radius: 10px;
+  transition: 0.2s;
+  width: 175%;
+  margin-bottom: 7px;
+}
+
+ /*sombra e mudar de cor ao passar o mouse*/
+button3:hover{
+  background-color: rgb(80, 80, 245);
+  box-shadow: 0 0 10px 0px rgba(0, 0, 0, 0.6);
+  
+}
+
+/*mudar de cor ao passar o mouse*/
+button3:focus{
+  outline: none;
+  background-color: rgb(24, 24, 110);
+}
+
+/*BOTÃO LOGOUT*/
+button4 {
+  background-color:rgb(255, 153, 51);
+  color: black;
+  border: none;
+  display: block;
+  cursor: pointer;
+  text-align: center;
+  padding: 0.7rem 0rem;
+  border-radius: 10px;
+  transition: 0.2s;
+  width: 175%;
+  font: 500 1rem LibreFranklin;
+}
+
+ /*sombra e mudar de cor ao passar o mouse*/
+button4:hover{
+  background-color: rgb(187, 104, 15);
+  box-shadow: 0 0 10px 0px rgba(0, 0, 0, 0.6);
+  
+}
+
+/*mudar de cor ao passar o mouse*/
+button4:focus{
+  outline: none;
+  background-color: rgb(145, 116, 0);
+}
+
+
+/*------login1----*/ 
+
+.header_login {
+  min-height: 100vh;
+  width: 100%;
+  background-image: linear-gradient(rgba(17, 15, 15, 0.7),rgba(17, 15, 15, 0.7));
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  text-align: right;
+}
+
+.divlogin {
+  width: 90%;
+    color: white;
+    position: absolute;
+    top: 25%;
+    left: 51%;
+    text-align: center;
+    transform: translate(-50%,-50%);
+    background: local;
+    align-items: center;
+}
+
+/*caixas para preencher área restrita*/
+.form__input2 {
+  display: block;
+  width: 175%;
+  padding: 0.5rem;
+  box-sizing: border-box;
+  border-radius: 10px;
+  border: 0px solid #dddddd;
+  outline: none;
+  background: #eeeeee;
+  transition: background 0.2s, border-color 0.2s;
+  font: 500 1rem LibreFranklin;
+  margin-bottom: 7px;
+}
+
+.form__input2 {
+  font: 500 1rem LibreFranklin;
+  margin-bottom: 7px;
+}
+
+.avatar{
+  vertical-align: middle;
+  border-radius: 50%;
+  width: 200px;
+  height:200px;
+  margin-bottom: 10px;
+}
+
+.avatar:hover {
+  box-shadow: 0 0 30px 0px rgba(207, 121, 8, 0.808);
+  transition: 0.5s;
+}
+
+.texto_avatar {
+  text-align: center;
+  color: white;
+}
+
+/* caixa do login e criar nova conta*/
+.container {
+  width: 400px;
+  max-width: 400px;
+  margin: 1rem;
+  padding: 2rem;
+  background-color: rgb(20 20 20 / 80%);
+  border-radius: 10px;
+  position: absolute;
+  align-items: center;
+  justify-content: center;
+  transform: translate(-50% , -50%);
+  top: 60%;
+  left: 50%;
+
+}
+
+.container, .form--hidden {
+  padding: 2rem 2rem 1rem 2rem;
+  width: 400px;
+  max-width: 400px;
+  margin: 1rem;
+  background-color: rgb(20 20 20 / 80%);
+  border-radius: 10px;
+  position: absolute;
+  align-items: center;
+  justify-content: center;
+}
+
+.container,
+.form__input,
+.form__button {
+  font: 500 1rem LibreFranklin;
+}
+
+.form--hidden {
+  display: none;
+}
+
+.form > *:first-child {
+  margin-top: 0;
+}
+
+.form > *:last-child {
+  margin-bottom: 0;
+}
+
+.form__title {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+
+/*caixas de username e palavra passe*/
+.form__input-group {
+  margin-bottom: 1rem;
+}
+
+.form__input {
+  display: block;
+  width: 100%;
+  padding: 0.75rem;
+  box-sizing: border-box;
+  border-radius: 10px;
+  border: 1px solid #dddddd;
+  outline: none;
+  background: #eeeeee;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+/*botão verificar username e palavra passe*/
+.form__button {
+  width: 100%;
+  padding: 1rem 2rem;
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: black;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  cursor: pointer;
+  background-color: rgb(57, 57, 239);;
+}
+
+/*sombra e mudar de cor on mouse hover*/
+.form__button:hover {
+  background: rgb(80, 80, 245);
+  box-shadow: 0 0 10px 0px rgba(0, 0, 0, 0.6);
+}
+
+/*mudar de cor on mouse click*/
+.form__button:focus {
+  outline: none;
+  background-color: rgb(67, 5, 212);
+}
+
+.form__text {
+  text-align: center;
+  padding-top: 15px;
+}
+
+.form__link {
+  color: rgba(255, 255, 255, 0.432);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.form__link:hover {
+  text-decoration: underline;
+}
+
+#login-message {
+  color: rgb(240, 105, 105);
+  font-weight: bold;
+  font-size: 15px;
+}
+
+#create-message {
+  color: rgb(240, 105, 105);
+  font-weight: bold;
+  font-size: 15px;
+}
+
+#create-message2{
+  color: rgb(146, 244, 146);
+  font-weight: bold;
+  font-size: 15px;
+}
+
+/* Quiz */
+
+.titleq {
+  color: white;
+  font-family: Titulo;
+  text-align: center;
+  margin: 10px 44%;
+  transition: transform 0.5s ease;
+}
+
+.titleq:hover {
+  transform: translateY(-1px);
+  cursor: default
+}
+
+.titleq, .quiztitle {
+  color: white;
+  font-family: Titulo;
+  font-size: 4.0vw;
+  text-decoration: none;
+  min-height: 15vh;
+  margin-top: 8vh;
+}
+
+#question-number {
+  min-height: 5vh;
+  color: #d9d9d9;
+}
+
+.qq {
+  background-color: rgba(255, 246, 246, 0.041);
+  padding: 3vh 50vh;
+  border-radius: 20px;
+}
+
+.backg_quiz {
+  background-color: rgb(11, 28, 52);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Estilo do título da pergunta */
+h2#question {
+color: #0077b6; /* Azul marinho */
+text-align: center;
+margin-bottom: 20px;
+}
+
+
+/* Contêiner de respostas */
+#answers {
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+
+
+/* Botões de respostas */
+#answers button {
+background-color: #00b4d8; /* Azul vibrante */
+color: white;
+border: none;
+padding: 12px;
+border-radius: 8px;
+cursor: pointer;
+font-size: 16px;
+transition: background-color 0.3s, transform 0.2s;
+}
+
+
+/* Efeito ao passar o mouse sobre o botão */
+#answers button:hover {
+background-color: #0096c7;
+transform: scale(1.05);
+}
+
+
+/* Resultado final */
+#answers p {
+font-size: 18px;
+color: #03045e;
+text-align: center;
+padding: 15px;
+background-color: #caf0f8;
+border-radius: 10px;
+border: 2px solid #0077b6;
+}
+
+

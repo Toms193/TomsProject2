@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<!-- Define a língua utilizada -->
+<html lang="pt">
+
+<head>
+  <!-- Define a codificação de caracteres para suportar acentos e caracteres especiais do português -->
+  <meta charset="UTF-8">
+  <!-- Definição para o site se adaptar a todo o tipo de ecrãs, incluindo telemóveis -->
+  <!-- Assegurar que o texto é legível e que todos os elementos estão bem dimensionados -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-----Necessário para os icones do footer---->
+  <title>Alforrecas</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Fonte para os icons que estão no footer -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="MDL_body" id="inicio">
+
+
+  <div class="header">
+    <!-- Barra FIXA que fica por cima -->
+    <nav class="barrra-navegacao">
+      <a href="Site.html"> <img src="img/LOGO2.png" alt="LOGO" class="LOGO"> </a>
+      <div  class="title">
+        <a href="#inicio">Alforrecas</a>
+      </div>
+      <div class="dropdown">
+        <button class="dropdown-btn" onmouseover="toggleDropdown()"><i class="fa-solid fa-bars fa-xl"></i></button>
+        <div onmouseover="toggleDropdown()" id="dropdown-menu" class="dropdown-content">
+          <a href="Site.html">Início</a>
+          <a href="medusa-da-lua.html">Medusa-da-lua</a>
+          <a href="agua-viva-cabeluda.html">Água-viva-cabeluda</a>
+          <a href="caravela-portuguesa.html">Caravela Portuguesa </a>
+          <a href="ovo-estrelado.html">Ovo Estrelado</a>
+          <a href="quiz.html">Quiz</a>
+          <a href="loja.html">Loja</a>
+        </div>
+      </div>
+      <a href="login2.html"><img id=avatar src="img/user3.png" class="perfil" ></a>
+      <span id="nome_barra"></span>
+    </nav>
+  </div>
+  <div class="divlogin">
+    <h1>LOGIN</h1>
+    <p>Faz login para personalizares a tua conta e escolheres o teu avatar!</p>
+  </div>
+  <div class="container" id="formbody">
+    <form class="form" id="login">
+      <div id="login-message"></div>
+      <div class="form__input-group">
+        <input type="text" id="nome" class="form__input" autofocus placeholder="Nome de utilizador ou Email">
+      </div>
+      <div class="form__input-group">
+        <input type="password" id="password" class="form__input" autofocus placeholder="Palavra-passe" onkeypress="process(event, this)">
+      </div>
+      <input id="loginBtn" class="form__button" type=button value="Login" onclick="checkPassword();" >
+      <p class="form__text">
+        <a class="form__link" href="./" id="linkCreateAccount">Não tens uma conta? Cria aqui.</a>
+      </p>
+    </form> 
+
+  <!---formulário nova conta--->
+    <form class="form form--hidden" id="createAccount">
+      <div id="create-message2"></div>  
+      <div id="create-message"></div>
+      <div class="form__input-group">
+        <input id="newUser" type="text"  class="form__input" autofocus placeholder="Nome de utilizador">
+        <div class="form__input-error-message"></div>
+      </div>
+      <div class="form__input-group">
+        <input id="newUserPass1" type="password" class="form__input" autofocus placeholder="Palavra-passe">
+        <div class="form__input-error-message"></div>
+      </div>
+      <div class="form__input-group">
+        <input id="newUserPass2" type="password" class="form__input" autofocus placeholder="Confirmar palavra-passe">
+        <div class="form__input-error-message"></div>
+      </div>
+      <input id="newUserBtn" class="form__button" type=button value="Confirmar" onclick="newUserInfo();" >
+      <p class="form__text">
+        <a class="form__link" href="./" id="linkLogin" >Já tens uma conta? Faz login.</a>
+      </p>
+    </form> 
+  </div>
+  <section class="footer MDL_cursor">
+    <h6>Mais sites para consultar sobre alforrecas:</h6>
+    <div class="icons">
+      <a href="https://gelavista.ipma.pt/" target="_blank"><i class="fa-solid fa-circle-info"></i></a>
+    </div>
+    <p id="data-hora" class="timer"></p>
+  </section>
+  <script src="JS-main.js"></script>
+  <script src="js-login.js"></script>
+  <script src="js-login2.js"></script>
+</body>
+</html>

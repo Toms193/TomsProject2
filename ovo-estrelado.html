@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<!-- Define a língua utilizada -->
+<html lang="pt">
+
+<head>
+  <!-- Define a codificação de caracteres para suportar acentos e caracteres especiais do português -->
+  <meta charset="UTF-8">
+  <!-- Definição para o site se adaptar a todo o tipo de ecrãs, incluindo telemóveis -->
+  <!-- Assegurar que o texto é legível e que todos os elementos estão bem dimensionados -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-----Necessário para os icones do footer---->
+  <title>Alforrecas</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Fonte para os icons que estão no footer -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="MDL_body" id="inicio">
+
+
+  <div class="header">
+    <!-- Barra FIXA que fica por cima -->
+    <nav class="barrra-navegacao">
+      <a href="Site.html"> <img src="img/LOGO2.png" alt="LOGO" class="LOGO"> </a>
+      <div  class="title">
+        <a href="#inicio">Alforrecas</a>
+      </div>
+      <div class="dropdown">
+        <button class="dropdown-btn" onmouseover="toggleDropdown()"><i class="fa-solid fa-bars fa-xl"></i></button>
+        <div onmouseover="toggleDropdown()" id="dropdown-menu" class="dropdown-content">
+          <a href="Site.html">Início</a>
+          <a href="medusa-da-lua.html">Medusa-da-lua</a>
+          <a href="agua-viva-cabeluda.html">Água-viva-cabeluda</a>
+          <a href="caravela-portuguesa.html">Caravela Portuguesa </a>
+          <a href="ovo-estrelado.html">Ovo Estrelado</a>
+          <a href="quiz.html">Quiz</a>
+          <a href="loja.html">Loja</a>
+        </div>
+      </div>
+      <a href="login2.html"><img id=avatar src="img/user3.png" class="perfil" ></a>
+      <span id="nome_barra"></span>
+    </nav>
+    <!-- Conteúdo que fica POR BAIXO da barra -->
+    <div class="text-box MDL_cursor" >
+      <h1 class="MDL_">Medusa-ovo-estrelado</h1>
+      <p class="">A Medusa-ovo-estrelado é uma espécie de medusa facilmente reconhecível pelas manchas em forma de estrela espalhadas pela umbrela.<br>
+         Habita principalmente águas frias do Pacífico Norte e do Atlântico Norte, movimentando-se lentamente e alimentando-se de outras pequenas medusas e plâncton, sendo fascinante pela sua aparência única.
+      </p>
+    </div>
+  </div>
+
+  <div class="informa MDL_cursor">
+    <h6>Fica a conhecer algumas das características desta alforreca.</h6>
+<!--Tabela-->
+    <div class="column">
+      <div class="caracteristicas MDL_cursor">
+        <img src="img/ovo_estrelado0.jpg" alt="Imagem da Medusa-ovo-estrelado" class="imgxl" />
+        <div>
+          <table class="tabela_caracteristicas">
+            <tr>
+              <th colspan="3">Características Principais</th>
+            </tr>
+            <tr>
+              <td rowspan="2">Nome</td>
+              <td>comum</td>
+              <td>Medusa-ovo-estrelado</td>
+            </tr>
+            <tr>
+              <td>científico</td>
+              <td><i>Phacellophora camtschatica</i></td>
+            </tr>
+            <tr>
+              <td>Dimensão média</td>
+              <td colspan="2">Umbrela até 30 cm de diâmetro; tentáculos até 3 metros</td>
+            </tr>
+            <tr>
+              <td>Alimentação</td>
+              <td colspan="2">Pequenas medusas, plâncton e pequenos crustáceos</td>
+            </tr>
+            <tr>
+              <td>Habitat</td>
+              <td colspan="2">Águas frias do Pacífico Norte e do Atlântico Norte</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+<!--Listas-->
+  <div class="informa">
+    <div class="row MDL_cursor">
+      <!--Primeira Lista-->
+      <div class="informa-col">
+        <img src="img/ovo_estrelado2.jpg" alt="Imagem da Medusa-ovo-estrelado" class="imginforma" />
+        <h2>Anatomia</h2>
+        <ul class="info-lista">
+          <li><strong>Umbrela:</strong> Corpo em forma de sino com manchas em forma de estrela, gelatinoso e flexível.</li>
+          <li><strong>Tentáculos:</strong> Longos e finos, usados para capturar presas e defesa.</li>
+          <li><strong>Cavidade Gastrovascular:</strong> Estômago central e canais radiais que distribuem nutrientes.</li>
+          <li><strong>Gônadas:</strong> Visíveis em forma circular na umbrela, responsáveis pela reprodução.</li>
+        </ul>
+      </div>
+    <!--Segunda Lista-->
+      <div class="informa-col">
+        <img src="img/ovo_estrelado1.jpg" alt="Imagem da Medusa-ovo-estrelado" class="imginforma" />
+        <h2>Comportamento</h2>
+        <ul class="info-lista">
+          <li>Movimenta-se lentamente, flutuando com correntes marítimas.</li>
+          <li>Alimenta-se de outras pequenas medusas e plâncton usando tentáculos urticantes.</li>
+          <li>Forma agregações moderadas em algumas regiões durante a alimentação.</li>
+          <li>Reage a estímulos simples através da sua rede nervosa difusa.</li>
+        </ul>
+      </div>
+    <!--Terceira Lista-->
+      <div class="informa-col">
+        <img src="img/ovo_estrelado3.jpg" alt="Imagem da Medusa-ovo-estrelado" class="imginforma" />
+        <h2>Curiosidades</h2>
+        <ol class="info-lista">
+          <li>O padrão em estrela na umbrela é único e distingue-a de outras medusas.</li>
+          <li>Pode predar outras medusas, sendo parcialmente carnívora em relação a congéneres.</li>
+          <li>Não possui cérebro, mas responde a estímulos através de uma rede nervosa simples.</li>
+          <li>É considerada uma espécie fascinante para estudos sobre predação entre medusas.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+<!--Mais informações-->
+  <section class="footer MDL_cursor">
+    <h6>Mais sites para consultar sobre alforrecas:</h6>
+    <div class="icons">
+      <a href="https://gelavista.ipma.pt/" target="_blank"><i class="fa-solid fa-circle-info"></i></a>
+    </div>
+    <p id="data-hora" class="timer"></p>
+  </section>
+  <script src="JS-main.js"></script>
+</body>
+</html>

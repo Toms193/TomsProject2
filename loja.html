@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<!-- Define a língua utilizada -->
+<html lang="pt">
+
+<head>
+  <!-- Define a codificação de caracteres para suportar acentos e caracteres especiais do português -->
+  <meta charset="UTF-8">
+  <!-- Definição para o site se adaptar a todo o tipo de ecrãs, incluindo telemóveis -->
+  <!-- Assegurar que o texto é legível e que todos os elementos estão bem dimensionados -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-----Necessário para os icones do footer---->
+  <title>Alforrecas</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Fonte para os icons que estão no footer -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="MDL_body" id="inicio">
+
+
+  <div class="header">
+    <!-- Barra FIXA que fica por cima -->
+    <nav class="barrra-navegacao">
+      <a href="Site.html"> <img src="img/LOGO2.png" alt="LOGO" class="LOGO"> </a>
+      <div  class="title">
+        <a href="#inicio">Alforrecas</a>
+      </div>
+      <div class="dropdown">
+        <button class="dropdown-btn" onmouseover="toggleDropdown()"><i class="fa-solid fa-bars fa-xl"></i></button>
+        <div onmouseover="toggleDropdown()" id="dropdown-menu" class="dropdown-content">
+          <a href="Site.html">Início</a>
+          <a href="medusa-da-lua.html">Medusa-da-lua</a>
+          <a href="agua-viva-cabeluda.html">Água-viva-cabeluda</a>
+          <a href="caravela-portuguesa.html">Caravela Portuguesa </a>
+          <a href="ovo-estrelado.html">Ovo Estrelado</a>
+          <a href="quiz.html">Quiz</a>
+          <a href="loja.html">Loja</a>
+        </div>
+      </div>
+      <a href="login2.html"><img id=avatar src="img/user3.png" class="perfil" ></a>
+      <span id="nome_barra"></span>
+    </nav>
+  </div>
+
+
+
+
+  <script src="js-loja.js"></script>
+  <script src="JS-main.js"></script>
+</body>

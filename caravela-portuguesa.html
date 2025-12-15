@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<!-- Define a língua utilizada -->
+<html lang="pt">
+
+<head>
+  <!-- Define a codificação de caracteres para suportar acentos e caracteres especiais do português -->
+  <meta charset="UTF-8">
+  <!-- Definição para o site se adaptar a todo o tipo de ecrãs, incluindo telemóveis -->
+  <!-- Assegurar que o texto é legível e que todos os elementos estão bem dimensionados -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-----Necessário para os icones do footer---->
+  <title>Alforrecas</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Fonte para os icons que estão no footer -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="MDL_body" id="inicio">
+
+
+  <div class="header">
+    <!-- Barra FIXA que fica por cima -->
+    <nav class="barrra-navegacao">
+      <a href="Site.html"> <img src="img/LOGO2.png" alt="LOGO" class="LOGO"> </a>
+      <div  class="title">
+        <a href="#inicio">Alforrecas</a>
+      </div>
+      <div class="dropdown">
+        <button class="dropdown-btn" onmouseover="toggleDropdown()"><i class="fa-solid fa-bars fa-xl"></i></button>
+        <div onmouseover="toggleDropdown()" id="dropdown-menu" class="dropdown-content">
+          <a href="Site.html">Início</a>
+          <a href="medusa-da-lua.html">Medusa-da-lua</a>
+          <a href="agua-viva-cabeluda.html">Água-viva-cabeluda</a>
+          <a href="caravela-portuguesa.html">Caravela Portuguesa </a>
+          <a href="ovo-estrelado.html">Ovo Estrelado</a>
+          <a href="quiz.html">Quiz</a>
+          <a href="loja.html">Loja</a>
+        </div>
+      </div>
+      <a href="login2.html"><img id=avatar src="img/user3.png" class="perfil" ></a>
+      <span id="nome_barra"></span>
+    </nav>
+    <!-- Conteúdo que fica POR BAIXO da barra -->
+    <div class="text-box MDL_cursor">
+      <h1 class="MDL_">Caravela-portuguesa</h1>
+      <p>A Caravela-portuguesa é um organismo colonial formado por múltiplos pólipos especializados, que parecem uma única alforreca.<br>
+         Vive em águas quentes e subtropicais do Atlântico e do Pacífico, flutuando à superfície com a ajuda de sua bolsa de gás, podendo formar grandes agregações perigosas para os seres humanos.
+      </p>
+    </div>
+  </div>
+
+<!-----Caracteristicas Alforeca---->
+
+  <div class="informa MDL_cursor">
+    <h6>Fica a conhecer algumas das características desta alforreca.</h6>
+    <!--Tabela-->
+    <div class="column">
+      <div class="caracteristicas MDL_cursor">
+        <img src="img/caravela_port1.jpg" alt="Imagem da Caravela-portuguesa" class="imgxl" />
+        <div>
+          <table class="tabela_caracteristicas">
+            <tr>
+              <th colspan="3">Características Principais</th>
+            </tr>
+            <tr>
+              <td rowspan="2">Nome</td>
+              <td>comum</td>
+              <td>Caravela-portuguesa</td>
+            </tr>
+            <tr>
+              <td>científico</td>
+              <td><i>Physalia physalis</i></td>
+            </tr>
+            <tr>
+              <td>Dimensão média</td>
+              <td colspan="2">Bolsa flutuante até 30 cm; tentáculos até 50 metros</td>
+            </tr>
+            <tr>
+              <td>Alimentação</td>
+              <td colspan="2">Plâncton, pequenos peixes e crustáceos capturados pelos tentáculos urticantes</td>
+            </tr>
+            <tr>
+              <td>Habitat</td>
+              <td colspan="2">Águas tropicais e subtropicais do Atlântico e Pacífico</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+<!--Listas-->
+  <div class="informa">
+    <div class="row MDL_cursor">
+    <!--Primeira Lista-->
+      <div class="informa-col ">
+        <img src="img/caravela_port0.jpg" alt="Imagem da Caravela-portuguesa" class="imginforma" />
+        <h2>Anatomia</h2>
+        <ul class="info-lista">
+          <li><strong>Bolsa flutuante:</strong> Permite flutuar na superfície e funciona como vela natural.</li>
+          <li><strong>Tentáculos:</strong> Longos, urticantes, usados para capturar presas e defesa.</li>
+          <li><strong>Pólipos especializados:</strong> Diferentes tipos para alimentação, reprodução e defesa.</li>
+          <li><strong>Cnidócitos:</strong> Células urticantes presentes nos tentáculos para capturar presas.</li>
+        </ul>
+      </div>
+    <!--Segunda Lista-->
+      <div class="informa-col">
+        <img src="img/caravela_port2.jpg" alt="Imagem da Caravela-portuguesa" class="imginforma" />
+        <h2>Comportamento</h2>
+        <ul class="info-lista">
+          <li>Flutua na superfície do mar com o vento e correntes marítimas.</li>
+          <li>Forma grandes agregações que podem percorrer longas distâncias.</li>
+          <li>Captura presas usando tentáculos urticantes e pólipos especializados.</li>
+          <li>Não possui sistema nervoso centralizado; reage de forma simples a estímulos.</li>
+        </ul>
+      </div>
+    <!--Terceira Lista-->
+      <div class="informa-col">
+        <img src="img/caravela_port3.jpg" alt="Imagem da Caravela-portuguesa" class="imginforma" />
+        <h2>Curiosidades</h2>
+        <ol class="info-lista">
+          <li>É um organismo colonial, composto por vários pólipos especializados.</li>
+          <li>Os tentáculos podem causar queimaduras graves em humanos.</li>
+          <li>Não é uma alforreca única, mas sim uma colónia de indivíduos que trabalham juntos.</li>
+          <li>Pode flutuar grandes distâncias e formar aglomerados visíveis à superfície do mar.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+<!--Mais Informações-->
+  <section class="footer MDL_cursor">
+    <h6>Mais sites para consultar sobre alforrecas:</h6>
+    <div class="icons">
+      <a href="https://gelavista.ipma.pt/" target="_blank"><i class="fa-solid fa-circle-info"></i></a>
+    </div>
+    <p id="data-hora" class="timer"></p>
+  </section>
+  <script src="JS-main.js"></script>
+</body>
+</html>

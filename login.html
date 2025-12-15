@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<!-- Define a língua utilizada -->
+<html lang="pt">
+
+<head>
+  <!-- Define a codificação de caracteres para suportar acentos e caracteres especiais do português -->
+  <meta charset="UTF-8">
+  <!-- Definição para o site se adaptar a todo o tipo de ecrãs, incluindo telemóveis -->
+  <!-- Assegurar que o texto é legível e que todos os elementos estão bem dimensionados -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-----Necessário para os icones do footer---->
+  <title>Alforrecas</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Fonte para os icons que estão no footer -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="MDL_body" id="inicio">
+
+
+  <div class="header">
+    <!-- Barra FIXA que fica por cima -->
+    <nav class="barrra-navegacao">
+      <a href="Site.html"> <img src="img/LOGO2.png" alt="LOGO" class="LOGO"> </a>
+      <div  class="title">
+        <a href="#inicio">Alforrecas</a>
+      </div>
+      <div class="dropdown">
+        <button class="dropdown-btn" onmouseover="toggleDropdown()"><i class="fa-solid fa-bars fa-xl"></i></button>
+        <div onmouseover="toggleDropdown()" id="dropdown-menu" class="dropdown-content">
+          <a href="Site.html">Início</a>
+          <a href="medusa-da-lua.html">Medusa-da-lua</a>
+          <a href="agua-viva-cabeluda.html">Água-viva-cabeluda</a>
+          <a href="caravela-portuguesa.html">Caravela Portuguesa </a>
+          <a href="ovo-estrelado.html">Ovo Estrelado</a>
+          <a href="quiz.html">Quiz</a>
+          <a href="loja.html">Loja</a>
+        </div>
+      </div>
+      <a href="login2.html"><img id=avatar src="img/user3.png" class="perfil" ></a>
+      <span id="nome_barra"></span>
+    </nav>
+  </div>
+
+  <section>
+    <div class="text-box-rest">
+      <h1>ÁREA RESTRITA</h1>
+      <p>Completa abaixo a conta com os teus dados</p>
+    </div>
+
+    <div class="row-caixa-restrita">
+      <div class="rest-col">
+        <img id="avatarLogin" src="img/user3.png"/>
+      </div>
+      <div>
+        <div id="intro">
+          <div id="coiso"></div>
+        </div>
+        <table id="user_data">
+          <tbody >
+            <tr> <!---questionario dados do utilizador na página restrita--->
+              <td><input id="nome_comp" class="form__input2" type="text" autofocus placeholder="Nome Completo"></td>
+            </tr>
+            <tr>
+              <td><input id="email" class="form__input2" type="email" autofocus placeholder="Email" required></td>
+            </tr>
+            <tr>
+              <td>     
+                <label class="data_tabela">Data de nascimento:</label>   
+                <input id="data_nasc" class="form__input2" type="date" id="start" name="trip-start"
+                value="">
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <select id="sexo" class="form__input2">
+                  <option value="" disabled selected hidden>Sexo - Selecione...</option>
+                  <option value="none"></option>
+                  <option value="feminino">Feminino</option>
+                  <option value="masculino">Masculino</option>
+                  <option value="alforreca">Alforreca</option>
+                  <option value="outro">Outro</option>
+                </select>
+              </td>
+            </tr>
+          </tbody>
+          <tr>
+            <td><button3 id="salvar" onclick="writeUserData(this)" className="button">Salvar Dados de Utilizador</button3> <!---botão salvar dados do utilizador--></td>
+          </tr>
+          <tr>
+            <td><button4 id="logout" className="button" onclick="handleLogout()"> <!----botão logout a chamar const handleLogout no loginrest.js - javascript ---->
+            <i className="fas fa-power-off"></i>Log Out</button4></td>
+          </tr>
+        </table>
+      </div>
+    </div>
+  </section>    
+  <section>
+    <div class="texto_avatar">
+      <h1>Escolhe o teu avatar!</h1>
+      <p>Clica no teu avatar preferido para escolher a foto de perfil</p>
+    </div>
+    <div class="row">
+      <div class="column">
+        <img id = "Avatar1" src="img/medusa_lua3.jpg" alt="avatar" class="avatar" onclick="changeAvatar(this)"/></button>
+        <h3>Medusa-da-lua</h3>
+      </div>
+      <div class="column">
+        <img id = "Avatar2" src="img/agua_viva_cabeluda2.jpg" alt="avatar" class="avatar" onclick="changeAvatar(this)"/></button>
+        <h3>Água-viva-cabeluda</h3>
+      </div>
+      <div class="column">
+        <img id = "Avatar3" src="img/caravela_port1.jpg" alt="avatar" class="avatar" onclick="changeAvatar(this)"/></button>
+        <h3>Caravela Portuguesa</h3>
+      </div>
+      <div class="column">
+        <img id = "Avatar4" src="img/ovo_estrelado0.jpg" alt="avatar" class="avatar" onclick="changeAvatar(this)"/></button>
+        <h3>Ovo estrelado</h3>
+      </div>
+    </div>
+    <div class="row">
+      <div class="column">
+        <img id = "AvatarD" src="img/user3.png" alt="avatar" class="avatar" onclick="clearAvatar(this)"/></button>
+        <h3>Apaga Avatar</h3>
+      </div>
+    </div>           
+  </section>
+  <section class="footer MDL_cursor">
+    <h6>Mais sites para consultar sobre alforrecas:</h6>
+    <div class="icons">
+      <a href="https://gelavista.ipma.pt/" target="_blank"><i class="fa-solid fa-circle-info"></i></a>
+    </div>
+    <p id="data-hora" class="timer"></p>
+  </section>
+  <script src="JS-main.js"></script>
+  <script src="JS-login.js"></script>
+</body>
+</html>

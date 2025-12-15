@@ -1,0 +1,72 @@
+Título: Alforrecas
+
+
+Autoria: 
+
+Bernardo Semblano nº 2 
+Tomás Lopes nº 24
+
+
+Objetivo: Dar a conhecer mais sobre vários tipos de alforrecas pois são criaturas fascinantes
+
+
+Organização do Site:
+
+1-página inicial com um breve video de alforrecas seguido da apresentação dos vários tipos
+2-medusa-da-lua (alforreca específica) é dado a conhecer mais sobre esta espécie (características, anatomia, comportamento e curiosidades)
+3-água-viva-cabeluda (alforreca específica) é dado a conhcer mais sobvre esta espécie (características, anatomia, comportamento e curiosidades)
+4-caravela-portuguesa (alforreca específica) é dado a conhcer mais sobvre esta espécie (características, anatomia, comportamento e curiosidades)
+5-medusa-ovo-estrelado (alforreca específica) é dado a conhcer mais sobvre esta espécie (características, anatomia, comportamento e curiosidades)7
+
+Novos Elementos:
+
+  HTML:
+
+     1-<span>
+     2-<nav>
+     3-<audio autoplay loop>
+     4-<scipt> (Script estritamente necessário pois o Chrome bloqueava a música.)
+     5-<video autoplay muted loop playsinline>
+     6-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+     7-<section>
+
+  CSS:
+    1-background-attachment:
+    2-audio {display: none;}
+    3-opacity: 0;
+    4-line-height:
+    5-background-size:
+    6-text-shadow:
+    7-text-decoration-color:
+    8-align-items:
+    9-justify-content:
+    10-display: flex;
+    11-:hover
+    12-scroll-behavior: smooth;
+    13-cursor: default;
+    14-transition: transform 0.5s ease;
+    15-transition-duration: 3s;
+    16-animation-name: anim;
+    17-animation-duration: 3s;
+    18-animation-delay: 3s;
+    19-animation-iteration-count: infinite;
+    20-animation-direction: alternate;
+    21-@keyframes anim
+    22-transition-property: transform;
+    23-background-image: linear-gradient(rgba(4, 18, 42, 0.345), rgb(11, 28, 52)), url(img/header1.jpg);
+    24-min-height: 100vh;
+    25-transform: rotate(-180deg)
+    26-font-family: Helvetica;
+    27-object-fit: contain
+    28-background: local;
+    29-font-size: 20px;
+    30-@font-face
+    31- box-sizing: border-box;
+
+     (Entre Outros)
+
+Observações:
+É recomendado o uso do som no máximo para uma melhor experiência
+
+Grau de participação:50%-50%
+Auto-avaliação:20

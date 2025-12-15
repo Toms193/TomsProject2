@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alforrecas</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="backg_quiz">
+  <div class="header_quiz">
+    <!-- Barra FIXA que fica por cima -->
+    <nav class="barrra-navegacao">
+      <a href="Site.html"> <img src="img/LOGO2.png" alt="LOGO" class="LOGO"> </a>
+      <div class="title">
+        <a class="alf_rest">Alforrecas</a>
+      </div>
+      <div class="dropdown" id="dropdown">
+        <button class="dropdown-btn" onmouseover="toggleDropdown()"><i class="fa-solid fa-bars fa-xl"></i></button>
+        <div onmouseover="toggleDropdown()" id="dropdown-menu" class="dropdown-content">
+          <a href="Site.html">Início</a>
+          <a href="medusa-da-lua.html">Medusa-da-lua</a>
+          <a href="agua-viva-cabeluda.html">Água-viva-cabeluda</a>
+          <a href="caravela-portuguesa.html">Caravela Portuguesa </a>
+          <a href="ovo-estrelado.html">Ovo Estrelado</a>
+          <a href="quiz.html">Quiz</a>
+        </div>
+      </div>
+      <a href="login.html"><img id="avatar" src="img/user3.png" class="perfil" ></a>
+      <span id="nome_barra"></span>
+    </nav>
+  </div>
+  <div class="titleq">
+    <p class="quiztitle"> Quiz </p>
+  </div>
+  <div class="qq">
+    <h2 id="question"></h2>
+    <p id="question-number"></p>
+    <div id="answers"></div>
+    <div id="result-image"></div>
+  </div>
+  <script src="JS-main.js"></script>
+  <script src="js-quiz.js"></script>
+</body>
